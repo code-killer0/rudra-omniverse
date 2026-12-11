@@ -1,26 +1,19 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-display: "Clash Display", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Switzer", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0b0b0d;
+  color: #ece9e1;
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -15%, rgba(255, 77, 0, 0.12), transparent),
+    radial-gradient(ellipse 60% 40% at 85% 10%, rgba(212, 175, 55, 0.06), transparent);
+}
+
+h1, h2, h3, .font-display {
+  font-family: "Clash Display", ui-sans-serif, system-ui, sans-serif;
 }
